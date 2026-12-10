@@ -1,16 +1,21 @@
-## Hi there 👋
+Hi there, I'm Krishna Reddy 👋
 
-<!--
-**kreddy-iam/kreddy-iam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a B.Tech CSE graduate focused on Cybersecurity, Cloud Infrastructure, and Identity & Access Management (IAM). I enjoy building automated security labs, managing identity workflows, and scripting administrative tasks.
 
-Here are some ideas to get you started:
+🛠️ Core Skills & Training
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+• Identity & Access: Active Directory, Azure Entra ID, AWS IAM, Privileged Access Management (PAM)
+• Cloud & Systems: AWS, Linux, Windows Server, TCP/IP Networking
+• Automation & Scripting: PowerShell, Python, Bash
+• Security & Coursework: CompTIA Security+ (701) & CCNA (200-301) Training Courses, Log Analysis & Incident Response
+
+🚀 Featured Projects
+
+• Automated Log Analysis & Incident Response Lab: Integrated Wazuh manager and agents across Linux and Windows with custom Python and PowerShell scripts to detect and respond to threats automatically.
+• Identity & Access Automation: Built PowerShell and AWS IAM scripts to automate user provisioning, role assignments, and least-privilege audits.
+
+📫 Connect With Me
+
+• GitHub: github.com/kreddy-iam
+• LinkedIn: linkedin.com/in/your-linkedin-handle
+• Email: your.email@example.com

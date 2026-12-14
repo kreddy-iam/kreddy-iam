@@ -16,6 +16,6 @@ I'm a B.Tech CSE graduate focused on Cybersecurity, Cloud Infrastructure, and Id
 
 📫 Connect With Me
 
-• GitHub: github.com/kreddy-iam
-• LinkedIn: www.linkedin.com/in/p-krishna-reddy-7b11802b5
+• GitHub: github.com/kreddy-iam'
+• LinkedIn: www.linkedin.com/in/p-krishna-reddy-7b11802b5'
 • Email: krishnareddy8249@gmail.com
